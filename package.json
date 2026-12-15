@@ -154,6 +154,8 @@
     "$mol_charset_encode",
     "$mol_charset_buffer",
     "$mol_file_transaction",
+    "$node_modules_mol",
+    "$node_modules",
     "$demo_mol",
     "$demo_mol_button",
     "$mol_button_major",
