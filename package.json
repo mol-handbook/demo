@@ -1,6 +1,6 @@
 {
   "name": "demo",
-  "version": "0.0.20261222144503",
+  "version": "0.0.20261223143459",
   "exports": {
     "node": {
       "import": "./node.mjs",
